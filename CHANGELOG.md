@@ -1,4 +1,11 @@
-## [1.0.5](https://github.com/NoiXdev/fleetorio/compare/v1.0.4...v) (2026-11-19)
+## [1.0.6](https://github.com/NoiXdev/fleetorio/compare/v1.0.5...v) (2026-12-17)
+
+
+### Bug Fixes
+
+* **docker:** pin base image to PHP 8.4.29 ([f3f42f7](https://github.com/NoiXdev/fleetorio/commit/f3f42f752672c2dd371b7c52841496770f28fcc4))
+
+## [1.0.5](https://github.com/NoiXdev/fleetorio/compare/v1.0.4...v1.0.5) (2026-11-19)
 
 ## [1.0.4](https://github.com/NoiXdev/fleetorio/compare/v1.0.3...v1.0.4) (2026-10-21)
 
