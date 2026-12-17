@@ -260,7 +260,7 @@ das weiterhin Aufgabe des Proxys.
 
 ### Sonstiges zum Image
 
-- Basis-Image: `dunglas/frankenphp`, fest gepinnt auf `1.12.6-php8.4.23-bookworm` (kein
+- Basis-Image: `dunglas/frankenphp`, fest gepinnt auf `1.14.2-php8.4.29-trixie` (kein
   `latest`, kein wandernder Tag). PHP 8.4, nicht 8.3: `composer.json` nennt zwar `"php": "^8.3"`,
   aber `composer.lock` sperrt tatsächlich `symfony/console` & Co. auf `v8.1.x`, was PHP ≥8.4.1
   voraussetzt — die Testsuite lief nie unter PHP 8.3, DDEV selbst nutzt Version 8.4
